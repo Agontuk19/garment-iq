@@ -71,7 +71,7 @@ GarmentIQ links three steps that are usually separate:
 
 ### Core user flow to try
 
-1. Open the live prototype and choose **Try the live demo** (Quality Inspector).
+1. Open the [live prototype](https://garment-iq-lime.vercel.app/) and choose **Try the live demo** (Quality Inspector).
 2. Start an inspection, pick a garment sample and run the (simulated) AI analysis.
 3. Confirm, correct or reject each finding, then sign off.
 4. Switch role to **Quality Manager** to see the verified result in the quality overview and investigation.
@@ -110,9 +110,8 @@ This repository currently contains **only a static frontend prototype and docume
 
 | Tool | Used for |
 |---|---|
-| Claude Code (Anthropic) | AI coding assistant that helped write and review frontend code, styling, UI copy, mock data and documentation |
-
-_The team should add any other AI tools used (for example for the pitch deck, video, voice-over or images)._
+| Claude Code (Anthropic) | Code and slides |
+| ChatGPT (OpenAI) | Idea and pitch |
 
 ### Images and media
 
