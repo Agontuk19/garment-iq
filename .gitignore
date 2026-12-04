@@ -1,0 +1,18 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Local env, logs and editor/agent state
+.env
+.env.*
+!.env.example
+*.log
+coverage
+.claude/settings.local.json
+.vscode/*
+!.vscode/extensions.json
+.claude/
+*.tsbuildinfo
+.vercel
+pitch/
