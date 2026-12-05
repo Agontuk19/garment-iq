@@ -112,6 +112,7 @@ This repository currently contains **only a static frontend prototype and docume
 |---|---|
 | Claude Code (Anthropic) | Code and slides |
 | ChatGPT (OpenAI) | Idea and pitch |
+| Kokoro-82M TTS (bm_george voice, run locally, Apache-2.0) | Video narration (synthetic voice) |
 
 ### Images and media
 
